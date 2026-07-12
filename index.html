@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base64 Encoder Decoder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <header>
+
+        <div>
+            <h1>Base64 Encoder Decoder</h1>
+            <p>Encode and Decode text instantly with one click.</p>
+        </div>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </header>
+
+    <div class="card">
+
+        <label>Input</label>
+
+        <textarea
+        id="inputText"
+        placeholder="Enter your text here..."></textarea>
+
+        <div class="buttons">
+
+            <button id="encodeBtn">
+                <i class="fa-solid fa-lock"></i>
+                Encode
+            </button>
+
+            <button id="decodeBtn">
+                <i class="fa-solid fa-lock-open"></i>
+                Decode
+            </button>
+
+            <button id="clearBtn">
+                <i class="fa-solid fa-trash"></i>
+                Clear
+            </button>
+
+            <button id="swapBtn">
+                <i class="fa-solid fa-arrow-down"></i>
+                Swap
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <label>Output</label>
+
+        <textarea
+        id="outputText"
+        readonly
+        placeholder="Output will appear here..."></textarea>
+
+        <div class="buttons">
+
+            <button id="copyBtn">
+                <i class="fa-solid fa-copy"></i>
+                Copy
+            </button>
+
+            <button id="downloadBtn">
+                <i class="fa-solid fa-download"></i>
+                Download
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
